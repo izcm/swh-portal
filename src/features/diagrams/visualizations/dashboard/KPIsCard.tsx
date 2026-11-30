@@ -1,11 +1,11 @@
 import {
   alignEnd,
-  LineChart,
   splitWithGaps,
   stackWithGaps,
   toDegrees,
   type Point,
-} from "@/lib/svg";
+} from "@a2zb/svg";
+import { LineChart } from "@/lib/svg";
 import { skewAtT } from "./skewAtT";
 
 // the KPI rows: a number per row and a line between rows, each slanted like

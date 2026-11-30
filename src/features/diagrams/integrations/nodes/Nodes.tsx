@@ -1,15 +1,14 @@
 import { useId } from "react";
 
 import { cn } from "@/lib/cn";
+import { pointOnLine, type Point } from "@a2zb/svg";
 import {
   accent,
   allFills,
   allStrokes,
   BoxBody,
-  pointOnLine,
   type BoxRoof,
   type BoxStrokes,
-  type Point,
 } from "@/lib/svg";
 import { nodeData } from "./data";
 import {

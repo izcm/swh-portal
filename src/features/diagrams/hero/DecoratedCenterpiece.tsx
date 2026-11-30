@@ -1,10 +1,10 @@
 import {
-  accentGlow,
   addVector,
   boxCorners,
   isoCubeEdgeVectors,
   scaleVector,
-} from "@/lib/svg";
+} from "@a2zb/svg";
+import { accentGlow } from "@/lib/svg";
 
 import { Centerpiece } from "../shared/centerpiece/Centerpiece";
 import { centerpieceLayout } from "../shared/centerpiece/centerpieceLayout";

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { spaceBetween } from "@/lib/svg";
+import { spaceBetween } from "@a2zb/svg";
 
 // fake code: line numbers + animated bars. meant to be a child of CodeEditor,
 // given the same viewboxWidth / viewboxHeight as that window

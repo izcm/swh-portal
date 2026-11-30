@@ -1,7 +1,7 @@
 import { useId } from "react";
 
-import { placeItemCenter, Tube } from "@/lib/svg";
-import { RadialGauge } from "@/lib/svg/components/analytics/RadialGauge";
+import { placeItemCenter } from "@a2zb/svg";
+import { RadialGauge, Tube } from "@/lib/svg";
 
 // a gauge, as big as fits in the box, with a tube in its open bottom.
 // drawn from (0, 0)

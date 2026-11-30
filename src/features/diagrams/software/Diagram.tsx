@@ -11,7 +11,7 @@ import {
   scaleVector,
   standOn,
   type Point,
-} from "@/lib/svg";
+} from "@a2zb/svg";
 
 import { Floor } from "../shared/floor/Floor";
 import { EdgeGradient } from "../shared/gradients";

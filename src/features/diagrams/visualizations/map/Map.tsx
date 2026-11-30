@@ -1,5 +1,6 @@
 import { useId } from "react";
-import { DebugPoints, layoutUnit, polygonPath, type Point } from "@/lib/svg";
+import { layoutUnit, polygonPath, type Point } from "@a2zb/svg";
+import { DebugPoints } from "@/lib/svg";
 import { CityMap } from "./CityMap";
 import { WindowHeader } from "../../shared/window/WindowHeader";
 import { CornerDecorator } from "./CornerDecorator";

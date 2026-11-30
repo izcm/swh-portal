@@ -9,7 +9,7 @@ import {
   pointOnLine,
   spaceEvenly,
   splitWithGaps,
-} from "@/lib/svg";
+} from "@a2zb/svg";
 import { connectorPaths } from "./connectors";
 import { nodeData } from "./data";
 

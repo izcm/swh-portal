@@ -1,9 +1,5 @@
-import {
-  allFills,
-  ISOCube,
-  isoCubeMetrics,
-  type BoxLook,
-} from "@/lib/svg";
+import { isoCubeMetrics } from "@a2zb/svg";
+import { allFills, ISOCube, type BoxLook } from "@/lib/svg";
 import { glassCube } from "../glass";
 
 // the shared 2x2 base, drawn top to bottom. y = where the top cube sits

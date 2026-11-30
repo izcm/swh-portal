@@ -5,9 +5,9 @@
 ## SVG components: share the layout, not the drawing
 
 - When a part of a diagram should be reusable, share the **layout function**
-  (the geometry: positions, sizes, bounding box) in `lib/svg`. The component
+  (the geometry: positions, sizes, bounding box) in `@a2zb/svg`. The component
   that draws it stays in its diagram's folder and draws its own look (glass,
-  rows, ink). Example: `cascadeLayout` lives in `lib/svg/layouts/arrange/` and
+  rows, ink). Example: `cascadeLayout` lives in `@a2zb/svg` (`layouts/arrange/`) and
   is shared, while `ActionCards` lives in `automation/` and belongs only to
   the automation diagram.
 - Don't add content slots or extra props (like `cardContent` or an `ink` box)

@@ -1,5 +1,5 @@
-import { isoCubeMetrics, type Point } from "../../logic";
-import { boxCorners } from "../../layouts";
+import { isoCubeMetrics, type Point } from "@a2zb/svg";
+import { boxCorners } from "@a2zb/svg";
 import { BoxShadow } from "./BoxShadow";
 
 type IsoCubeMetrics = ReturnType<typeof isoCubeMetrics>;

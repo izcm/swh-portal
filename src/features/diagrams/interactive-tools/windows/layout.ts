@@ -1,4 +1,4 @@
-import { cascadeLayout, deg, layoutUnit, pointOnLine } from "@/lib/svg";
+import { cascadeLayout, deg, layoutUnit, pointOnLine } from "@a2zb/svg";
 
 export function windowLayout({
   groupWidth,

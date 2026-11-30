@@ -1,5 +1,5 @@
 import { cn } from "@/lib/cn";
-import { deg } from "@/lib/svg";
+import { deg } from "@a2zb/svg";
 
 import { Floor, tileStyleNames } from "../shared/floor/Floor";
 import {

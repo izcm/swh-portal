@@ -1,5 +1,5 @@
-import { radialLayout } from "../../layouts/arrange/radialLayout";
-import { arcPath, pointOnCircle, type Point } from "../../logic";
+import { radialLayout } from "@a2zb/svg";
+import { arcPath, pointOnCircle, type Point } from "@a2zb/svg";
 
 export function RadialGauge({
   x,

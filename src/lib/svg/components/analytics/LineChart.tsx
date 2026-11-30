@@ -1,5 +1,5 @@
 import { useId } from "react";
-import { toPoints, type Point } from "../../logic";
+import { toPoints, type Point } from "@a2zb/svg";
 
 type LineChartProps = {
   width: number;
@@ -138,13 +138,4 @@ export function LineChart({
         })}
     </g>
   );
-}
-
-// angle (radians) of the line from first to last point, as drawn in a chart of
-// this size — 0 is flat, negative points up, positive points down
-export function trendAngle(values: number[], width: number, height: number) {
-  const points = toPoints(values, width, height);
-  const first = points[0];
-  const last = points[points.length - 1];
-  return Math.atan2(last.y - first.y, last.x - first.x);
 }

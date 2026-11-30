@@ -4,7 +4,7 @@ import {
   roundedCornerPath,
   type Point,
   type Vector,
-} from "@/lib/svg";
+} from "@a2zb/svg";
 
 export function CornerDecorator({
   start,

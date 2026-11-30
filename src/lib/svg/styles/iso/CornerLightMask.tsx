@@ -1,5 +1,5 @@
 import { useId } from "react";
-import type { IsoBox, Point } from "../../logic";
+import type { IsoBox, Point } from "@a2zb/svg";
 
 // a mask that shows only around center, fading out at radius
 export function CornerLightMask({

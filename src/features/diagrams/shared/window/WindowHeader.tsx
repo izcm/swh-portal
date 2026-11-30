@@ -1,4 +1,4 @@
-import { alignCenter, alignEnd } from "@/lib/svg";
+import { alignCenter, alignEnd } from "@a2zb/svg";
 import { WindowDots } from "./WindowDots";
 
 // a window's header strip: an outlined tube on the left, window

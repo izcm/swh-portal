@@ -1,4 +1,4 @@
-import { deg, type Point } from "@/lib/svg";
+import { deg, type Point } from "@a2zb/svg";
 import { tileStyleNames } from "../shared/floor/Floor";
 import { floorLayout } from "../shared/floor/floorLayout";
 

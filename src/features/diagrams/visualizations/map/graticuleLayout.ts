@@ -1,4 +1,4 @@
-import { deg, pointOnCircle, type Point } from "@/lib/svg";
+import { deg, pointOnCircle, type Point } from "@a2zb/svg";
 
 // a globe grid seen from above its pole: circles around the pole (latitude
 // lines) and straight lines out from it (longitude lines). the closer the pole

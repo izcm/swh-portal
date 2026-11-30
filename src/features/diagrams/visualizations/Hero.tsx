@@ -7,7 +7,7 @@ import {
   parallelogramMatrix,
   roundedPolygonPath,
   splitWithGaps,
-} from "@/lib/svg";
+} from "@a2zb/svg";
 
 import { Map } from "./map/Map";
 import { Dashboard } from "./dashboard/Dashboard";

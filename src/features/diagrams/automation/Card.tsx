@@ -1,5 +1,6 @@
 import { cn } from "@/lib/cn";
-import { alignCenter, deg, Gear, gearLayout } from "@/lib/svg";
+import { alignCenter, deg, gearLayout } from "@a2zb/svg";
+import { Gear } from "@/lib/svg";
 
 export function AutomationCard({ className }: { className?: string }) {
   const viewboxWidth = 320;

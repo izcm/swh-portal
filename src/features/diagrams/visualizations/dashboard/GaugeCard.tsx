@@ -3,9 +3,9 @@ import {
   spaceEvenly,
   splitWithGaps,
   toDegrees,
-  Tube,
   type Point,
-} from "@/lib/svg";
+} from "@a2zb/svg";
+import { Tube } from "@/lib/svg";
 import { Gauge } from "./Gauge";
 import { skewAtT } from "./skewAtT";
 

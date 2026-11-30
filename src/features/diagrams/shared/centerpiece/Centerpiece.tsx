@@ -1,12 +1,11 @@
 import { useId } from "react";
+import { isoCubeMetrics, type Point } from "@a2zb/svg";
 import {
   CornerLightMask,
   ISOCube,
   accent,
   accentGlow,
   allFills,
-  isoCubeMetrics,
-  type Point,
 } from "@/lib/svg";
 
 type IsoMetrics = ReturnType<typeof isoCubeMetrics>;

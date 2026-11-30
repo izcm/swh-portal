@@ -4,7 +4,7 @@ import {
   deg,
   dropAlongEdge,
   paddedBox,
-} from "@/lib/svg";
+} from "@a2zb/svg";
 import { nodesLayout } from "./nodes/layout";
 
 type Angles = { angleA: number; angleB: number };

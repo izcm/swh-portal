@@ -1,12 +1,12 @@
 import { CircleCheck, FileText, Mail, type LucideIcon } from "lucide-react";
 
 import {
-  accentGlow,
   alignCenter,
   glyphStrokeLucide,
   stackWithGaps,
   type cascadeLayout,
-} from "@/lib/svg";
+} from "@a2zb/svg";
+import { accentGlow } from "@/lib/svg";
 
 import { CascadeBoards } from "../shared/CascadeBoards";
 

@@ -1,4 +1,5 @@
-import { chartSeparatorStyle, type Point } from "../../logic";
+import { type Point } from "@a2zb/svg";
+import { chartSeparatorStyle } from "../../style";
 
 // the faint dashed guide lines behind a chart: `count` lines, evenly spaced
 // between the top and the bottom, `insetX` in from the left and right edges.

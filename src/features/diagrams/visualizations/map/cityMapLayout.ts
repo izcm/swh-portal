@@ -1,4 +1,4 @@
-import { type Point } from "@/lib/svg";
+import { type Point } from "@a2zb/svg";
 import { scandinaviaOrthographicBounds } from "./ScandinaviaOrthographic";
 
 // where the city map sits: `height` tall, top-left at (x, y), turned `rotation`

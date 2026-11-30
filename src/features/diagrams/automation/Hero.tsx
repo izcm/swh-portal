@@ -6,10 +6,10 @@ import {
   cascadeLayout,
   deg,
   dropAlongEdge,
-  Gear,
   gearLayout,
   paddedBox,
-} from "@/lib/svg";
+} from "@a2zb/svg";
+import { Gear } from "@/lib/svg";
 import { Floor, tileStyleNames } from "../shared/floor/Floor";
 import {
   serviceFloorLayout,

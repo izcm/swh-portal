@@ -1,4 +1,5 @@
-import { ISOCube, isoCubeMetrics, type BoxLook } from "@/lib/svg";
+import { isoCubeMetrics } from "@a2zb/svg";
+import { ISOCube, type BoxLook } from "@/lib/svg";
 import { CubeBase } from "./CubeBase";
 import { glassCube } from "../glass";
 

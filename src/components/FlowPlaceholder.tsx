@@ -1,4 +1,4 @@
-import { alignCenter } from "@/lib/svg";
+import { alignCenter } from "@a2zb/svg";
 
 export function FlowPlaceholder({ label }: { label: string }) {
   const viewboxWidth = 480;

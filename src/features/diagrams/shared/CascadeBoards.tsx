@@ -1,4 +1,4 @@
-import { type cascadeLayout } from "@/lib/svg";
+import { type cascadeLayout } from "@a2zb/svg";
 
 // a cascade's boards, back to front: the back one
 // `backOpacity` see-through, fading up to solid at the front.

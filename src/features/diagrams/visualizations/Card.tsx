@@ -1,5 +1,6 @@
 import { cn } from "@/lib/cn";
-import { alignCenter, DebugPoints, layoutUnit } from "@/lib/svg";
+import { alignCenter, layoutUnit } from "@a2zb/svg";
+import { DebugPoints } from "@/lib/svg";
 import { CityMap } from "./map/CityMap";
 import { cityMapLayout } from "./map/cityMapLayout";
 import { scandinaviaOrthographicBounds } from "./map/ScandinaviaOrthographic";

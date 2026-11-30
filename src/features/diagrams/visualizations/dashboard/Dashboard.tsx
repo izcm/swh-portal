@@ -1,12 +1,11 @@
 import {
   addVector,
-  DebugLines,
-  DebugPoints,
   padVerticalSides,
   pointOnLine,
   splitWithGaps,
   type Point,
-} from "@/lib/svg";
+} from "@a2zb/svg";
+import { DebugLines, DebugPoints } from "@/lib/svg";
 import { RecessedPolygon } from "./RecessedPolygon";
 import { RegionSelect } from "./RegionSelect";
 import { KPIsCard } from "./KPIsCard";

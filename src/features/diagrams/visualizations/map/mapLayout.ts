@@ -3,7 +3,7 @@ import {
   placeItemCenter,
   scaleVector,
   type Point,
-} from "@/lib/svg";
+} from "@a2zb/svg";
 import { scandinaviaOrthographicBounds } from "./ScandinaviaOrthographic";
 
 // the map board's inner trapezoid, corner brackets and the map. `map` is

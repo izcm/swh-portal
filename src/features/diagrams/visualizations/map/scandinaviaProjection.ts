@@ -1,4 +1,4 @@
-import { deg, type Point } from "@/lib/svg";
+import { deg, type Point } from "@a2zb/svg";
 
 // where a longitude / latitude lands in ScandinaviaOrthographic's outline
 // coordinates. the outlines came without their projection, so these numbers

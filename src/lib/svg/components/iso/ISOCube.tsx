@@ -1,4 +1,4 @@
-import { deg, isoCubeMetrics, type Point } from "../../logic";
+import { deg, isoCubeMetrics, type Point } from "@a2zb/svg";
 import { BoxBody, type BoxLook } from "./BoxBody";
 
 type ISOCubeProps = Partial<Point> &

@@ -1,4 +1,4 @@
-import { boxCorners, diamondPath, type Point } from "@/lib/svg";
+import { boxCorners, diamondPath, type Point } from "@a2zb/svg";
 
 // a diamond floor of diamond tiles, its middle at `center`
 export function floorLayout({

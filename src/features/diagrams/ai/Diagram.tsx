@@ -1,13 +1,13 @@
 import { cn } from "@/lib/cn";
 import {
-  accentGlow,
   alignCenter,
   deg,
   glyphStroke,
   paddedBox,
   spaceBetween,
   toDegrees,
-} from "@/lib/svg";
+} from "@a2zb/svg";
+import { accentGlow } from "@/lib/svg";
 import { CodeEditor } from "./editor/CodeEditor";
 
 export function AIDiagram({ className }: { className?: string }) {

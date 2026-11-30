@@ -1,7 +1,7 @@
 import { cn } from "@/lib/cn";
 
 // shared svg helpers
-import { deg, isoFloorCenter } from "@/lib/svg";
+import { deg, isoFloorCenter } from "@a2zb/svg";
 
 // the big glass cube with the small one inside
 import { DecoratedCenterpiece } from "./DecoratedCenterpiece";

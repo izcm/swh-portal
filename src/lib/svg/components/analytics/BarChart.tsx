@@ -1,4 +1,4 @@
-import { equalizerLayout } from "../../layouts";
+import { equalizerLayout } from "@a2zb/svg";
 
 type BarChartProps = {
   x?: number;

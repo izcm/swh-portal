@@ -1,4 +1,4 @@
-import type { Point } from "../../logic";
+import type { Point } from "@a2zb/svg";
 
 export function TheodorusSpiral({
   x,

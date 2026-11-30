@@ -1,5 +1,5 @@
 import { useId, type ReactNode } from "react";
-import { glyphStroke, type ShapeProps } from "@/lib/svg";
+import { glyphStroke, type ShapeProps } from "@a2zb/svg";
 import { WindowDots } from "../../shared/window/WindowDots";
 import { EditorCode } from "./EditorCode";
 

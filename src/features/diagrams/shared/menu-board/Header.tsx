@@ -1,5 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import { glyphStrokeLucide } from "@/lib/svg";
+import { glyphStrokeLucide } from "@a2zb/svg";
 
 // a menu board's header: an icon and a title next to it, centered in the
 // header's height. drawn from (0, 0)

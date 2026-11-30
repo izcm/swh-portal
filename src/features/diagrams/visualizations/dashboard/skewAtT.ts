@@ -1,4 +1,4 @@
-import { pointOnLine, type Point } from "@/lib/svg";
+import { pointOnLine, type Point } from "@a2zb/svg";
 
 // the angle of the line across `panel` at fraction t down its sides
 export function skewAtT(panel: Point[], t: number) {

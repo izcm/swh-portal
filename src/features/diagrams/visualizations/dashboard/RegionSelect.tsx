@@ -1,6 +1,6 @@
 import { ChevronDown, Layers } from "lucide-react";
 
-import { glyphStrokeLucide, toDegrees, type Point } from "@/lib/svg";
+import { glyphStrokeLucide, toDegrees, type Point } from "@a2zb/svg";
 import { skewAtT } from "./skewAtT";
 
 // the region dropdown: an icon, the region's name and a chevron, slanted like

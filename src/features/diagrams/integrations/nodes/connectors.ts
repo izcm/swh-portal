@@ -1,4 +1,4 @@
-import type { Point } from "@/lib/svg";
+import type { Point } from "@a2zb/svg";
 
 export function connectorPaths(starts: Point[], ends: Point[]) {
   return starts.map((start, i) => {

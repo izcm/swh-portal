@@ -3,7 +3,7 @@ import {
   roundCorner,
   roundedPolygonPath,
   type Point,
-} from "../../logic";
+} from "@a2zb/svg";
 
 // the 4 corners of a box's roof (its top face). left is at x = 0
 export type BoxRoof = { left: Point; top: Point; right: Point; bottom: Point };

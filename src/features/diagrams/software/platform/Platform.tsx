@@ -1,13 +1,6 @@
 import { useId } from "react";
-import {
-  accentGlow,
-  allFills,
-  BoxBody,
-  boxCorners,
-  gridLines,
-  type BoxSize,
-  type Point,
-} from "@/lib/svg";
+import { boxCorners, gridLines, type BoxSize, type Point } from "@a2zb/svg";
+import { accentGlow, allFills, BoxBody } from "@/lib/svg";
 import { EdgeGradient } from "../../shared/gradients";
 
 // the platform look: solid accent roof, dark walls, a floor, soft glow.

@@ -1,7 +1,7 @@
 import { useId } from "react";
 
-import { accentGlow } from "../logic";
-import type { gearLayout } from "../layouts";
+import { accentGlow } from "../style";
+import type { gearLayout } from "@a2zb/svg";
 
 const wallGray = "oklch(from var(--accent-faint) l c h / 1)";
 

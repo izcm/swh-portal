@@ -2,7 +2,6 @@ import type { ReactNode } from "react";
 import { ChevronRight, type LucideIcon } from "lucide-react";
 
 import {
-  accent,
   alignCenter,
   contentBoxLayout,
   glyphStrokeLucide,
@@ -11,7 +10,8 @@ import {
   splitWithGaps,
   stackWithGaps,
   type cascadeLayout,
-} from "@/lib/svg";
+} from "@a2zb/svg";
+import { accent } from "@/lib/svg";
 
 import { CascadeBoards } from "../CascadeBoards";
 

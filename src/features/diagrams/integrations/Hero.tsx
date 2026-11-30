@@ -1,5 +1,6 @@
 import { cn } from "@/lib/cn";
-import { deg, SyncArrows } from "@/lib/svg";
+import { deg } from "@a2zb/svg";
+import { SyncArrows } from "@/lib/svg";
 
 import { Floor, tileStyleNames } from "../shared/floor/Floor";
 import {

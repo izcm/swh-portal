@@ -1,4 +1,4 @@
-import type { Point } from "../../logic";
+import type { Point } from "@a2zb/svg";
 
 // a line for each [start, end] pair, hidden with the other svg-debug marks.
 // one color for all lines, or one per line

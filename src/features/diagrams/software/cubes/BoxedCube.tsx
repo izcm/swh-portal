@@ -1,14 +1,13 @@
 import { useId } from "react";
 
+import { isoCubeMetrics, type Point } from "@a2zb/svg";
 import {
   accentGlow,
   allStrokes,
   BoxBody,
   CornerLightMask,
   ISOCube,
-  isoCubeMetrics,
   type BoxRoof,
-  type Point,
 } from "@/lib/svg";
 import { EdgeGradient } from "../../shared/gradients";
 import { glassCube, glassEdgeOpacity } from "../glass";

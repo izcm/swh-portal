@@ -1,5 +1,5 @@
 import type { SVGProps } from "react";
-import { arcPath, donutArcs } from "../../logic";
+import { arcPath, donutArcs } from "@a2zb/svg";
 import type { Slice } from "./types";
 
 // a ring cut into slices, each starting where the previous one ends.

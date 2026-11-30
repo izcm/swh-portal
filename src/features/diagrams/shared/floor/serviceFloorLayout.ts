@@ -1,4 +1,4 @@
-import { layoutUnit } from "@/lib/svg";
+import { layoutUnit } from "@a2zb/svg";
 import { floorLayout } from "./floorLayout";
 
 export const serviceFloorLook = {

@@ -1,6 +1,6 @@
 import { Fragment, useId } from "react";
 import { Check } from "lucide-react";
-import { boundingBox, glyphStrokeLucide } from "@/lib/svg";
+import { boundingBox, glyphStrokeLucide } from "@a2zb/svg";
 import { EdgeGradient } from "../../shared/gradients";
 import type { windowLayout } from "./layout";
 

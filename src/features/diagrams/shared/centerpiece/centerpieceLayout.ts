@@ -1,4 +1,4 @@
-import { isoCubeMetrics, isoFloorCenter, standOn } from "@/lib/svg";
+import { isoCubeMetrics, isoFloorCenter, standOn } from "@a2zb/svg";
 
 // the centerpiece's proportions: a big cube with a small cube standing in the
 // middle of its floor. the caller picks the big cube's size and the camera angle

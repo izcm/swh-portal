@@ -1,4 +1,5 @@
-import { layoutUnit, placeItemCenter, stackWithGaps, Tube } from "@/lib/svg";
+import { layoutUnit, placeItemCenter, stackWithGaps } from "@a2zb/svg";
+import { Tube } from "@/lib/svg";
 import type { IntegrationsLayout } from "./layout";
 
 // the right box: two tilted windows, the front one holding a table of pills.
