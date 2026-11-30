@@ -44,7 +44,7 @@ export const automation: Localized<Service> = {
       title: "Automatiser gjentakende oppgaver",
       paragraphs: [
         "Automatisering innebærer at programvare utfører forhåndsdefinerte oppgaver uten at brukeren trenger å starte dem manuelt. Oppgavene kan utløses av bestemte hendelser, oppfylte betingelser eller faste tidspunkter.",
-        "Det kan for eksempel være å behandle innkommende e-poster, oppdatere oppføringer eller sende varsler når noe endrer seg. Automatisering kan også brukes til å hente inn data fra eksterne systemer med jevne mellomrom.",
+        "Det kan for eksempel være å behandle innkommende e-poster, oppdatere oppføringer, sende varsler når noe endrer seg eller hente inn data fra eksterne systemer med jevne mellomrom.",
         "SWH hjelper med å kartlegge aktuelle prosesser, definere regelsett og stå for programmering og vedlikehold.",
       ],
     },

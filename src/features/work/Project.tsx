@@ -67,7 +67,7 @@ export function Project({
                     href={url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-accent underline"
+                    className="text-link"
                   >
                     {new URL(url).host} ↗
                   </a>

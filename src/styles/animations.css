@@ -25,3 +25,14 @@
 .in-from-left {
   animation: in-from-left 180ms ease-out;
 }
+
+@keyframes in-from-right-subtle {
+  from {
+    opacity: 0.4;
+    transform: translateX(4px);
+  }
+}
+
+.in-from-right-subtle {
+  animation: in-from-right-subtle 180ms ease-out;
+}

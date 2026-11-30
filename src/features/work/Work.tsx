@@ -40,7 +40,7 @@ export function Work() {
             <p>{t.intro}</p>
             <p>
               {t.recommend}{" "}
-              <a href="#hubben" className="text-accent underline">
+              <a href="#hubben" className="text-link">
                 Hubben
               </a>
               .
@@ -51,7 +51,7 @@ export function Work() {
                 href="https://izblocks.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-accent underline"
+                className="text-link"
               >
                 izblocks.com
               </a>

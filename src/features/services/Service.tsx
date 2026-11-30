@@ -17,7 +17,7 @@ function ServiceNav() {
 
       {/* bg so content scrolls under it; -mx-4 px-4 covers the side gutters on mobile */}
       <nav className="sticky top-[var(--nav-height)] z-10 -mx-4 mt-4 bg-ground px-4 py-4">
-        <ServiceLinks keepScroll />
+        <ServiceLinks />
       </nav>
     </>
   );
@@ -33,21 +33,21 @@ export function Service() {
   if (!section) return <Navigate to="/services" replace />;
 
   return (
-    <div className="tab-container max-w-6xl">
+    <div key={id} className="tab-container max-w-6xl">
       <ServiceNav />
-      <header className="mt-6">
+      <header className="mt-6 in-from-right-subtle">
         <h1 className="text-5xl">{section.title}</h1>
       </header>
       <div
         className={cn(
-          "flex mx-auto py-8 bg-transparent border-y border-line/40 rounded-none overflow-clip",
+          "flex mx-auto py-8 bg-transparent border-y border-line/40 rounded-none overflow-clip in-from-right-subtle",
           "md:border md:bg-lowered/40 md:rounded-sm",
         )}
       >
         <div className="max-w-160 w-full mx-auto">{section.diagrams.hero}</div>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6 in-from-right-subtle">
         <section>
           <span className="eyebrow">{t.overview}</span>
 

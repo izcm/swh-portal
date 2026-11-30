@@ -10,6 +10,10 @@
   @apply font-mono font-normal tracking-[0.15em] text-fg-tinted text-sm uppercase;
 }
 
+@utility text-link {
+  @apply text-accent underline hover:text-accent-strong;
+}
+
 @utility border-faint {
   @apply border-accent-muted/20;
 }

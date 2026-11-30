@@ -50,8 +50,8 @@ export const visualization: Localized<Service> = {
     overview: {
       title: "",
       paragraphs: [
-        "Bedrifter genererer store mengder data gjennom den daglige driften. Når denne informasjonen samles og visualiseres, blir det enklere å oppdage mønstre, se sammenhenger og ta beslutninger basert på faktiske tall.",
-        "En skreddersydd webapplikasjon kan hente data fra eksisterende systemer og presentere dem gjennom interaktive grafer, kart og oversikter tilpasset bedriftens arbeidsprosesser.",
+        "Bedrifter genererer store mengder data gjennom den daglige driften. Når denne informasjonen samles og visualiseres, blir det enklere å oppdage mønstre, og ta beslutninger basert på faktiske tall.",
+        "En webapplikasjon kan hente data fra eksisterende systemer og presentere dem gjennom interaktive grafer, kart og oversikter tilpasset bedriftens arbeidsprosesser.",
       ],
     },
     contact: {

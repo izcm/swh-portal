@@ -18,7 +18,7 @@ export function CombineNote({ className }: { className?: string }) {
     >
       <Info size={16} strokeWidth={1.5} className="text-accent" />
       {t.combine} · {t.seeExample}
-      <Link to="/work#hubben" className="text-accent underline">
+      <Link to="/work#hubben" className="text-link">
         Hubben
       </Link>
     </span>
