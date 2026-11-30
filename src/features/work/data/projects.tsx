@@ -1,6 +1,6 @@
 import { SvgPlaceholder } from "@/components/SvgPlaceholder";
 import type { Localized } from "@/lib/context/language";
-import type { MediaItem } from "../Showcase";
+import type { LightboxItem as MediaItem } from "@/components/LightBox";
 import type { TechnicalPart } from "../TechnicalParts";
 
 export type ProjectData = {
@@ -13,11 +13,13 @@ export type ProjectData = {
   services: string[];
   technicalParts: TechnicalPart[];
   mediaItems: MediaItem[];
+  url?: string;
 };
 
 const hubben = {
   id: "hubben",
   title: "Hubben",
+  url: "https://hubben.swh.no",
   services: [
     "integrations",
     "visualization",
@@ -86,12 +88,14 @@ export const projects: Localized<ProjectData[]> = {
           diagram: <SvgPlaceholder label="Diagram" width={450} height={200} />,
         },
       ],
-      mediaItems: Array.from({ length: 3 }).map((_, i) => ({
-        type: "image" as const,
-        src: `/hubben/hubben_${i + 1}.svg`,
-        alt: "temporary alt",
-        title: "Inspection overview",
-      })),
+      mediaItems: [
+        {
+          type: "youtube",
+          src: "https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ",
+          thumbnail: "/hubben/video_thumbnail.svg",
+          title: "Lorem ipsum",
+        },
+      ],
     },
   ],
   no: [
@@ -153,12 +157,14 @@ export const projects: Localized<ProjectData[]> = {
           diagram: <SvgPlaceholder label="Diagram" width={450} height={200} />,
         },
       ],
-      mediaItems: Array.from({ length: 3 }).map((_, i) => ({
-        type: "image" as const,
-        src: `/hubben/hubben_${i + 1}.svg`,
-        alt: "Lorem ipsum",
-        title: "Lorem ipsum",
-      })),
+      mediaItems: [
+        {
+          type: "youtube",
+          src: "https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ",
+          thumbnail: "/hubben/video_thumbnail.svg",
+          title: "Lorem ipsum",
+        },
+      ],
     },
   ],
 };

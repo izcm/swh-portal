@@ -3,20 +3,28 @@ import { Navigate, Outlet, Route, Routes, useLocation } from "react-router";
 import { ResponsiveToaster, useTheme } from "@a2zb/react";
 
 import { Nav, Footer, Hero, Work, Contact } from "./features";
-import { Service, ServiceLinks, Services } from "./features/services";
-import { copy as servicesCopy } from "./features/services/data/copy";
+import {
+  AllServicesLink,
+  CombineNote,
+  Service,
+  ServiceLinks,
+  Services,
+} from "./features/services";
 import { cn } from "@/lib/cn";
-import { useLanguage } from "@/lib/context/language";
 
 function Layout() {
-  const { pathname, state } = useLocation();
+  const { pathname, hash, state } = useLocation();
   const { theme } = useTheme();
 
   useLayoutEffect(() => {
     if (state?.keepScroll) return;
+    if (hash) {
+      document.getElementById(hash.slice(1))?.scrollIntoView();
+      return;
+    }
 
     window.scrollTo(0, 0);
-  }, [pathname, state]);
+  }, [pathname, hash, state]);
 
   return (
     <>
@@ -36,9 +44,6 @@ function Layout() {
 }
 
 function Home() {
-  const { lang } = useLanguage();
-  const t = servicesCopy[lang];
-
   return (
     <>
       <div className="md:min-h-below-nav-and-dev-banner mb-12 flex flex-col overflow-x-clip">
@@ -52,8 +57,9 @@ function Home() {
           "xl:mx-auto xl:w-[94vw] xl:px-0",
         )}
       >
-        <span className="eyebrow">{t.eyebrow}</span>
+        <AllServicesLink />
         <ServiceLinks />
+        <CombineNote className="self-start" />
       </section>
       {/* <Demo /> */}
     </>

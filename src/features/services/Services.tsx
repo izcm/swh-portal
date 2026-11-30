@@ -1,5 +1,4 @@
 import { Link } from "react-router";
-import { Info } from "lucide-react";
 
 import { cn } from "@/lib/cn";
 import { useLanguage } from "@/lib/context/language";
@@ -8,6 +7,7 @@ import { Card } from "@/components/Card";
 import { Reveal } from "@/components/Reveal";
 
 import { ArrowRight } from "./ArrowRight";
+import { CombineNote } from "./CombineNote";
 import { copy } from "./data/copy";
 import { services } from "./data/services";
 
@@ -25,10 +25,7 @@ export function Services() {
           <h1>{t.heading}</h1>
         </div>
 
-        <span className="self-end inline-flex items-center gap-2 text-sm text-subtle">
-          <Info size={16} strokeWidth={1.5} className="text-accent" />
-          {t.combine}
-        </span>
+        <CombineNote className="self-end" />
       </header>
 
       <div className="grid gap-6 lg:grid-cols-2">

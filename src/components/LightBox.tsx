@@ -1,11 +1,18 @@
-import { Modal } from "@a2zb/react";
-import { RoundIconBtn } from "./RoundIconBtn";
-import { ArrowLeft, ArrowRight, X } from "lucide-react";
-import { useSlides } from "@/lib/useSlides";
+import Lightbox from "yet-another-react-lightbox";
+import "yet-another-react-lightbox/styles.css";
+import { useControllableState } from "@/lib/useControllableState";
 
-type LightboxItem =
-  | { type: "image"; src: string; title?: string; alt: string }
-  | { type: "video"; src: string; title?: string };
+export type LightboxItem =
+  | { type: "image"; src: string; title: string; alt: string }
+  | { type: "video"; src: string; title: string }
+  | { type: "youtube"; src: string; title: string; thumbnail: string };
+
+declare module "yet-another-react-lightbox" {
+  interface SlideTypes {
+    video: { type: "video"; src: string };
+    youtube: { type: "youtube"; src: string; title?: string };
+  }
+}
 
 const defaultLabels = { close: "Close", previous: "Previous", next: "Next" };
 
@@ -32,84 +39,58 @@ export function LightBox({
   onClose,
 }: Props) {
   const labels = { ...defaultLabels, ...labelsProp };
-  const { index, prev, next } = useSlides({
-    count: items.length,
-    index: indexProp,
-    defaultIndex,
+  const [index, setIndex] = useControllableState(
+    indexProp,
+    defaultIndex ?? 0,
     onChange,
-  });
-  const current = items[index];
+  );
 
   return (
-    <Modal
-      isOpen={isOpen}
-      onClose={onClose}
-      hideCancelBtn
-      className="max-w-full size-full"
-      overlayClassName="bg-black/40 backdrop-blur-sm"
-    >
-      <div className="relative h-full">
-        <div
-          className="
-            absolute flex items-center justify-between
-             w-full mt-4 px-6 top-0
-            "
-        >
-          <span className="text-lg">
-            {index + 1} / {items.length}
-          </span>
-
-          <RoundIconBtn
-            onClick={onClose}
-            className="size-12 border-transparent"
-            label={labels.close}
-          >
-            <X />
-          </RoundIconBtn>
-        </div>
-
-        <div
-          className="
-            flex flex-wrap items-center justify-center 
-            gap-6 rounded h-full content-center
-            xl:flex-nowrap
-            "
-        >
-          <RoundIconBtn
-            onClick={prev}
-            label={labels.previous}
-            className="size-12 border-transparent"
-          >
-            <ArrowLeft className="size-8" strokeWidth={1.2} />
-          </RoundIconBtn>
-
-          {current.type === "image" ? (
-            <img
-              src={current.src}
-              alt={current.alt}
-              className="
-                rounded-lg  min-w-0 object-contain max-w-7xl
-                max-xl:order-first max-xl:basis-full
-
-                "
-            />
-          ) : (
-            <video
-              src={current.src}
-              controls
-              className="rounded-lg min-w-0 max-xl:order-first"
-            />
-          )}
-
-          <RoundIconBtn
-            onClick={next}
-            label={labels.next}
-            className="size-12 border-transparent"
-          >
-            <ArrowRight className="size-8" strokeWidth={1.2} />
-          </RoundIconBtn>
-        </div>
-      </div>
-    </Modal>
+    <Lightbox
+      open={isOpen}
+      close={onClose}
+      index={index}
+      on={{ view: ({ index }) => setIndex(index) }}
+      slides={items}
+      labels={{
+        Previous: labels.previous,
+        Next: labels.next,
+        Close: labels.close,
+      }}
+      styles={{
+        container: {
+          backgroundColor: "rgb(0 0 0 / 0.4)",
+          backdropFilter: "blur(8px)",
+        },
+      }}
+      render={{
+        slide: ({ slide, offset, rect }) => {
+          if (slide.type === "video") {
+            return (
+              <video
+                src={slide.src}
+                controls
+                className="rounded-lg max-h-full max-w-full"
+              />
+            );
+          }
+          if (slide.type === "youtube") {
+            if (offset !== 0) return null;
+            const width = Math.min(rect.width, rect.height * (16 / 9));
+            return (
+              <iframe
+                src={slide.src}
+                title={slide.title}
+                style={{ width }}
+                className="aspect-video rounded-lg"
+                allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                allowFullScreen
+              />
+            );
+          }
+          return undefined;
+        },
+      }}
+    />
   );
 }

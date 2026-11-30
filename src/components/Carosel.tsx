@@ -5,7 +5,11 @@ import { RoundIconBtn } from "./RoundIconBtn";
 import { cn } from "@/lib/cn";
 import { useSlides } from "@/lib/useSlides";
 
-export type CaroselItem = { content: ReactNode; title: string };
+export type CaroselItem = {
+  content: ReactNode;
+  thumbnail?: ReactNode;
+  title: string;
+};
 
 const defaultLabels = { previous: "Previous", next: "Next", figure: "FIG." };
 
@@ -147,18 +151,18 @@ export function CaroselThumbnails({
   goTo: (i: number) => void;
 }) {
   return (
-    <div className="flex gap-4">
+    <div className="grid grid-cols-3 gap-4">
       {items.map((item, i) => (
         <div
           onClick={() => goTo(i)}
           className={cn(
-            "cursor-pointer rounded border border-transparent p-0.5",
+            "cursor-pointer rounded border border-transparent p-0.5 aspect-video bg-black overflow-hidden flex items-center justify-center *:max-w-full *:max-h-full",
             i !== index && "hover:border-accent/60",
             i === index && "border border-accent hover:",
           )}
           key={i}
         >
-          {item.content}
+          {item.thumbnail ?? item.content}
         </div>
       ))}
     </div>

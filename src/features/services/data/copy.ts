@@ -4,6 +4,7 @@ export const copy: Localized<{
   eyebrow: string;
   heading: string;
   combine: string;
+  seeExample: string;
   explore: string;
   service: {
     overview: string;
@@ -17,6 +18,7 @@ export const copy: Localized<{
     eyebrow: "Services",
     heading: "What I build",
     combine: "Can be combined into a web app",
+    seeExample: "see the example",
     explore: "Explore",
     service: {
       overview: "Overview",
@@ -30,6 +32,7 @@ export const copy: Localized<{
     eyebrow: "Tjenester",
     heading: "Hva jeg lager",
     combine: "Kan kombineres til en webapp",
+    seeExample: "se eksempelet",
     explore: "Les mer",
     service: {
       overview: "Om tjenesten",

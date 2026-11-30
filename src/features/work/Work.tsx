@@ -43,6 +43,7 @@ export function Work() {
               <a href="#hubben" className="text-accent underline">
                 Hubben
               </a>
+              .
             </p>
             <p>
               {t.web3Before}{" "}

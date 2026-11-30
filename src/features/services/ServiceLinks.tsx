@@ -18,8 +18,8 @@ export function ServiceLinks({ keepScroll = false }: { keepScroll?: boolean }) {
             cn(
               "shrink-0 whitespace-nowrap rounded-sm border px-4 py-2 text-[11px] uppercase tracking-[0.2em] transition-colors",
               isActive
-                ? "border-accent/50 bg-raised/40 text-accent font-medium"
-                : "border-line text-subtle hover:text-fg font-normal",
+                ? "border-accent/70 bg-raised/40 text-accent font-medium in-data-[theme=light]:border-accent in-data-[theme=light]:bg-raised"
+                : "border-line text-subtle hover:text-fg hover:border-accent/60 font-normal in-data-[theme=light]:bg-raised",
             )
           }
         >

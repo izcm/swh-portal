@@ -21,6 +21,7 @@ export function Project({
     services: serviceIds,
     mediaItems,
     technicalParts,
+    url,
   },
   index,
 }: {
@@ -57,7 +58,22 @@ export function Project({
               {title}
               <span className="text-muted px-1">.</span>
             </h2>
-            <span className="text-subtle font-light">{subtitle}</span>
+            <span className="text-subtle font-light">
+              {subtitle}
+              {url && (
+                <>
+                  {" · "}
+                  <a
+                    href={url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-accent underline"
+                  >
+                    {new URL(url).host} ↗
+                  </a>
+                </>
+              )}
+            </span>
           </div>
 
           <div className="horizontal-line" />
@@ -99,7 +115,7 @@ export function Project({
                       if (i === slideIndex) setOpenLightBox(true);
                     }}
                   />
-                ) : (
+                ) : item.type === "video" ? (
                   <video
                     className="border border-line rounded"
                     src={item.src}
@@ -107,7 +123,22 @@ export function Project({
                       if (i === slideIndex) setOpenLightBox(true);
                     }}
                   />
+                ) : (
+                  <iframe
+                    className="border border-line rounded aspect-video w-180 max-w-full"
+                    src={item.src}
+                    title={item.title}
+                    allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                    allowFullScreen
+                  />
                 ),
+              thumbnail: item.type === "youtube" && (
+                <img
+                  className="border border-line rounded"
+                  src={item.thumbnail}
+                  alt={item.title}
+                />
+              ),
             }))}
             labels={t.showcase}
             index={slideIndex}

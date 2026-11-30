@@ -1,27 +1,25 @@
-import { Link, Navigate, useParams } from "react-router";
+import { Navigate, useParams } from "react-router";
 
 import { cn } from "@/lib/cn";
 import { useLanguage } from "@/lib/context/language";
 import { copy } from "./data/copy";
 import { services } from "./data/services";
+import { AllServicesLink } from "./AllServicesLink";
 import { RelatedServices } from "./RelatedServices";
 import { ServiceLinks } from "./ServiceLinks";
 
+// "Alle tjenester" scrolls away, the service links stick under the top nav
+// (siblings in the page container: sticky only sticks inside its parent)
 function ServiceNav() {
-  const { lang } = useLanguage();
-  const t = copy[lang].serviceNav;
-
   return (
-    <nav className="flex flex-col items-start gap-8">
-      <Link
-        to="/services"
-        className="eyebrow text-xs tracking-[0.25em] underline decoration-accent/50 decoration-1 underline-offset-8 hover:text-fg"
-      >
-        {t.allServices}
-      </Link>
+    <>
+      <AllServicesLink />
 
-      <ServiceLinks keepScroll />
-    </nav>
+      {/* bg so content scrolls under it; -mx-4 px-4 covers the side gutters on mobile */}
+      <nav className="sticky top-[var(--nav-height)] z-10 -mx-4 mt-4 bg-ground px-4 py-4">
+        <ServiceLinks keepScroll />
+      </nav>
+    </>
   );
 }
 
@@ -37,7 +35,7 @@ export function Service() {
   return (
     <div className="tab-container max-w-6xl">
       <ServiceNav />
-      <header className="mt-10">
+      <header className="mt-6">
         <h1 className="text-5xl">{section.title}</h1>
       </header>
       <div
