@@ -18,14 +18,14 @@ export function Services() {
 
   return (
     <div className="tab-container">
-      <header className="flex justify-between w-full">
+      <header className="flex flex-col gap-3 w-full md:flex-row md:justify-between">
         <div>
           {" "}
           <span className="eyebrow">{t.eyebrow}</span>
           <h1>{t.heading}</h1>
         </div>
 
-        <CombineNote className="self-end" />
+        <CombineNote className="md:self-end" />
       </header>
 
       <div className="grid gap-6 lg:grid-cols-2">
