@@ -84,7 +84,7 @@ export function CaroselSlide({
   return (
     <div
       className={cn(
-        "flex-1 self-center rounded-lg overflow-hidden",
+        "flex-1 self-center rounded-lg overflow-hidden cursor-pointer",
         animate && direction === "right" && "in-from-right",
         animate && direction === "left" && "in-from-left",
       )}

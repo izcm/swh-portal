@@ -5,7 +5,7 @@ import { useControllableState } from "@/lib/useControllableState";
 export type LightboxItem =
   | { type: "image"; src: string; title: string; alt: string }
   | { type: "video"; src: string; title: string }
-  | { type: "youtube"; src: string; title: string; thumbnail: string };
+  | { type: "youtube"; src: string; title: string };
 
 declare module "yet-another-react-lightbox" {
   interface SlideTypes {

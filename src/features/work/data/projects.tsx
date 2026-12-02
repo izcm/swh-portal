@@ -1,7 +1,9 @@
 import { SvgPlaceholder } from "@/components/SvgPlaceholder";
 import type { Localized } from "@/lib/context/language";
-import type { LightboxItem as MediaItem } from "@/components/LightBox";
+import type { LightboxItem } from "@/components/LightBox";
 import type { TechnicalPart } from "../TechnicalParts";
+
+type MediaItem = LightboxItem & { thumbnail?: string };
 
 export type ProjectData = {
   id: string;
@@ -90,9 +92,9 @@ export const projects: Localized<ProjectData[]> = {
       ],
       mediaItems: [
         {
-          type: "youtube",
-          src: "https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ",
-          thumbnail: "/hubben/video_thumbnail.svg",
+          type: "video",
+          src: "/hubben/video.mp4",
+          thumbnail: "/hubben/video_thumbnail.png",
           title: "Lorem ipsum",
         },
       ],
@@ -159,9 +161,9 @@ export const projects: Localized<ProjectData[]> = {
       ],
       mediaItems: [
         {
-          type: "youtube",
-          src: "https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ",
-          thumbnail: "/hubben/video_thumbnail.svg",
+          type: "video",
+          src: "/hubben/video.mp4",
+          thumbnail: "/hubben/video_thumbnail.png",
           title: "Lorem ipsum",
         },
       ],

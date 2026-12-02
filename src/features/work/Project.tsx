@@ -4,6 +4,7 @@ import { useLanguage } from "@/lib/context/language";
 
 import { Carosel } from "@/components/Carosel";
 import { LightBox } from "@/components/LightBox";
+import { PlayOverlay } from "@/components/PlayOverlay";
 
 import { services } from "../services/data/services";
 import { copy } from "./data/copy";
@@ -116,13 +117,16 @@ export function Project({
                     }}
                   />
                 ) : item.type === "video" ? (
-                  <video
-                    className="border border-line rounded"
-                    src={item.src}
-                    onClick={() => {
-                      if (i === slideIndex) setOpenLightBox(true);
-                    }}
-                  />
+                  <PlayOverlay>
+                    <video
+                      className="border border-line rounded aspect-video w-180 max-w-full"
+                      src={item.src}
+                      poster={item.thumbnail}
+                      onClick={() => {
+                        if (i === slideIndex) setOpenLightBox(true);
+                      }}
+                    />
+                  </PlayOverlay>
                 ) : (
                   <iframe
                     className="border border-line rounded aspect-video w-180 max-w-full"
@@ -132,12 +136,14 @@ export function Project({
                     allowFullScreen
                   />
                 ),
-              thumbnail: item.type === "youtube" && (
-                <img
-                  className="border border-line rounded"
-                  src={item.thumbnail}
-                  alt={item.title}
-                />
+              thumbnail: item.thumbnail && (
+                <PlayOverlay>
+                  <img
+                    className="border border-line rounded w-full"
+                    src={item.thumbnail}
+                    alt={item.title}
+                  />
+                </PlayOverlay>
               ),
             }))}
             labels={t.showcase}
