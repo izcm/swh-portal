@@ -1,9 +1,7 @@
 import { SvgPlaceholder } from "@/components/SvgPlaceholder";
 import type { Localized } from "@/lib/context/language";
-import type { LightboxItem } from "@/components/LightBox";
+import type { MediaItem } from "@a2zb/react/lightbox";
 import type { TechnicalPart } from "../TechnicalParts";
-
-type MediaItem = LightboxItem & { thumbnail?: string };
 
 export type ProjectData = {
   id: string;

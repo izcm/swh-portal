@@ -4,7 +4,7 @@ import { ArrowDown } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { useLanguage } from "@/lib/context/language";
 
-import { RoundIconBtn } from "@/components/RoundIconBtn";
+import { RoundIconBtn } from "@a2zb/react";
 
 import { copy } from "./data/copy";
 import { TechnicalParts, type TechnicalPart } from "./TechnicalParts";
