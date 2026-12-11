@@ -1,32 +1,26 @@
-# React + TypeScript + Vite
+# SWH Studio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+The landing page for SWH Studio, an independent Norwegian software company. Live at [swh.no](https://swh.no).
 
-Currently, two official plugins are available:
+![The front page of SWH Studio](img/ss_landing.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Services
 
-## React Compiler
+What SWH builds, with a page for each:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Integrations**: connecting systems and making their data accessible
+- **Visualization**: making sense of data through charts, maps and dashboards
+- **Interactive tools**: handling tasks directly from the application
+- **Automation**: letting software take care of repetitive tasks
 
-## Expanding the Oxlint configuration
+## Diagrams
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+Each service is explained with its own diagrams. They are all drawn in code as React SVG components, using layout and geometry helpers from `@a2zb/svg`.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+## Work
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Selected demos, with a link to the live app, screenshots, short videos and a technical summary. The first one is [Hubben](https://hubben.swh.no), which brings vehicle, contract and employee data together in one dashboard.
+
+## Language
+
+The site is in Norwegian and English. It opens in Norwegian, and the NO / EN switch in the menu changes the language and remembers the choice for the next visit.
