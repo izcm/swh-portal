@@ -1,10 +1,8 @@
-import { Fragment, useState } from "react";
+import { Fragment } from "react";
 
 import { useLanguage } from "@/lib/context/language";
 
-import { Carosel } from "@/components/Carosel";
-import { LightBox } from "@/components/LightBox";
-import { PlayOverlay } from "@/components/PlayOverlay";
+import { MediaGallery } from "@a2zb/react/lightbox";
 
 import { services } from "../services/data/services";
 import { copy } from "./data/copy";
@@ -38,9 +36,6 @@ export function Project({
     { label: labels.situation, text: situation },
     { label: labels.solution, text: solution },
   ];
-
-  const [slideIndex, setSlideIndex] = useState(0);
-  const [openLightBox, setOpenLightBox] = useState(false);
 
   return (
     <section
@@ -101,55 +96,11 @@ export function Project({
         </div>
 
         <div className="w-full mx-auto lg:max-w-180 self-center">
-          <Carosel
-            items={mediaItems.map((item, i) => ({
-              title: item.title,
-              content:
-                item.type === "image" ? (
-                  <img
-                    className="border border-line rounded"
-                    src={item.src}
-                    alt={item.alt}
-                    // the same img is used as a thumbnail — only the current
-                    // slide opens the lightbox, others just navigate
-                    onClick={() => {
-                      if (i === slideIndex) setOpenLightBox(true);
-                    }}
-                  />
-                ) : item.type === "video" ? (
-                  <PlayOverlay>
-                    <video
-                      className="border border-line rounded aspect-video w-180 max-w-full"
-                      src={item.src}
-                      poster={item.thumbnail}
-                      onClick={() => {
-                        if (i === slideIndex) setOpenLightBox(true);
-                      }}
-                    />
-                  </PlayOverlay>
-                ) : (
-                  <iframe
-                    className="border border-line rounded aspect-video w-180 max-w-full"
-                    src={item.src}
-                    title={item.title}
-                    allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
-                    allowFullScreen
-                  />
-                ),
-              thumbnail: item.thumbnail && (
-                <PlayOverlay>
-                  <img
-                    className="border border-line rounded w-full"
-                    src={item.thumbnail}
-                    alt={item.title}
-                  />
-                </PlayOverlay>
-              ),
-            }))}
+          <MediaGallery
+            items={mediaItems}
             labels={t.showcase}
-            index={slideIndex}
-            onChange={setSlideIndex}
             animate={false}
+            videoClassName="w-180"
           />
         </div>
         {/* <Showcase
@@ -159,15 +110,6 @@ export function Project({
         /> */}
       </div>
       <TechnicalSummary projectId={id} index={index} parts={technicalParts} />
-
-      <LightBox
-        items={mediaItems}
-        labels={t.showcase}
-        isOpen={openLightBox}
-        index={slideIndex}
-        onChange={setSlideIndex}
-        onClose={() => setOpenLightBox(false)}
-      />
     </section>
   );
 }
